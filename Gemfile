@@ -2,4 +2,4 @@
 
 source 'https://rubygems.org'
 
-gem 'steep', '~> 2.0.0', require: false
+gem 'steep', '~> 2.2.0', require: false
